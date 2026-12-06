@@ -13,7 +13,7 @@
 ## Start here
 
 1. **Best project:** [voice-clone-pipeline](https://github.com/saifullah-ai-engineer/voice-clone-pipeline) — lightweight, fully local voice cloning and lip-sync, no GPU, no paid APIs.
-2. **Full project list:** [portfolio-index](https://github.com/saifullah-ai-engineer/portfolio-index) — all 39 public repos, grouped.
+2. **Full project list:** [portfolio-index](https://github.com/saifullah-ai-engineer/portfolio-index) — all 34 public repos, grouped.
 3. **Talk to me:** [WhatsApp](https://wa.me/923096046239) or saifullahrao089@gmail.com — tell me where your enquiries leak, and I will tell you what an agent would fix first.
 
 ---
