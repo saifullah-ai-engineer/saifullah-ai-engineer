@@ -13,7 +13,7 @@
 ## Start here
 
 1. **Best project:** [voice-clone-pipeline](https://github.com/saifullah-ai-engineer/voice-clone-pipeline) — lightweight, fully local voice cloning and lip-sync, no GPU, no paid APIs.
-2. **Full project list:** [portfolio-index](https://github.com/saifullah-ai-engineer/portfolio-index) — all 23 public repos, grouped.
+2. **Full project list:** [portfolio-index](https://github.com/saifullah-ai-engineer/portfolio-index) — all 39 public repos, grouped.
 3. **Talk to me:** [WhatsApp](https://wa.me/923096046239) or saifullahrao089@gmail.com — tell me where your enquiries leak, and I will tell you what an agent would fix first.
 
 ---
@@ -32,7 +32,7 @@
 | [ocean-pilot-log](https://github.com/saifullah-ai-engineer/ocean-pilot-log) | AI Captain, a maritime logistics control tower for smart shipping routes and risk | Public repo with README, React, TypeScript, Supabase |
 | [advanced-rag-agent](https://github.com/saifullah-ai-engineer/advanced-rag-agent) | Advanced RAG system: document QA and code search lanes behind one LangGraph agent, hybrid retrieval, reranking, self-correction, citations, local evaluation | Public repo with README, demo, 40 tests, and v0.1.0 release |
 
-No stars, users, or results are claimed here, because none are measured yet. Six of these nine have v0.1.0 releases, and voice-receptionist-agent is at v0.2.2.
+No stars, users, or results are claimed here, because none are measured yet. Seven of these nine have v0.1.0 releases, and voice-receptionist-agent is at v0.2.2.
 
 ---
 
